@@ -1,0 +1,224 @@
+{
+  "@@locale": "en",
+  "appTitle": "Leavly",
+  "login": "Login",
+  "logout": "Logout",
+  "email": "Email",
+  "password": "Password",
+  "name": "Name",
+  "register": "Register",
+  "forgotPassword": "Forgot Password?",
+  "dashboard": "Dashboard",
+  "requests": "Requests",
+  "calendar": "Calendar",
+  "profile": "Profile",
+  "users": "Users",
+  "pending": "Pending",
+  "teamCalendar": "Team Calendar",
+  "remainingDays": "Remaining Days",
+  "vacationDays": "Vacation Days",
+  "vacationDaysPerYear": "Vacation Days Per Year",
+  "newRequest": "New Request",
+  "myRequests": "My Requests",
+  "startDate": "Start Date",
+  "endDate": "End Date",
+  "type": "Type",
+  "reason": "Reason",
+  "status": "Status",
+  "submit": "Submit",
+  "cancel": "Cancel",
+  "edit": "Edit",
+  "delete": "Delete",
+  "approve": "Approve",
+  "deny": "Deny",
+  "save": "Save",
+  "annual": "Annual Leave",
+  "sick": "Sick Leave",
+  "personal": "Personal Leave",
+  "unpaid": "Unpaid Leave",
+  "draft": "Draft",
+  "pendingApproval": "Pending Approval",
+  "approved": "Approved",
+  "rejected": "Rejected",
+  "cancelled": "Cancelled",
+  "notifications": "Notifications",
+  "settings": "Settings",
+  "language": "Language",
+  "english": "English",
+  "farsi": "فارسی",
+  "selectLanguage": "Select Language",
+  "addUser": "Add User",
+  "editUser": "Edit User",
+  "removeUser": "Remove User",
+  "role": "Role",
+  "user": "User",
+  "manager": "Manager",
+  "confirmDelete": "Are you sure you want to delete?",
+  "yes": "Yes",
+  "no": "No",
+  "reviewNotes": "Review Notes",
+  "totalDays": "Total Days",
+  "createdAt": "Created At",
+  "updatedAt": "Updated At",
+  "conflictWarning": "This request conflicts with existing vacation",
+  "insufficientDays": "Insufficient vacation days",
+  "invalidDateRange": "Invalid date range",
+  "requestSubmitted": "Request submitted successfully",
+  "requestApproved": "Request approved",
+  "requestRejected": "Request rejected",
+  "requestCancelled": "Request cancelled",
+  "upcomingVacations": "Upcoming Vacations",
+  "recentRequests": "Recent Requests",
+  "teamOverview": "Team Overview",
+  "pendingRequests": "Pending Requests",
+  "noRequests": "No requests yet",
+  "noNotifications": "No notifications",
+  "markAsRead": "Mark as Read",
+  "viewDetails": "View Details",
+  "filterByStatus": "Filter by Status",
+  "all": "All",
+  "searchUsers": "Search users",
+  "noUsers": "No users found",
+  "editRequest": "Edit Request",
+  "update": "Update",
+  "requestUpdated": "Request updated successfully",
+  "cancelRequest": "Cancel Request",
+  "confirmCancelRequest": "Are you sure you want to cancel this request?",
+  "requestCancelled": "Request cancelled",
+  "markAllAsRead": "Mark all as read",
+  "noVacationsOnDay": "No vacations on this day",
+  "enterReason": "Enter reason for vacation",
+  "selectStartDateFirst": "Please select start date first",
+  "selectDates": "Please select dates",
+  "conflictDetected": "Conflict Detected",
+  "managerDashboard": "Manager Dashboard",
+  "welcomeUser": "Welcome, {name}!",
+  "@welcomeUser": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "employees": "Employees",
+  "viewAll": "View All",
+  "noPendingRequests": "No pending requests",
+  "noEmployeesFound": "No employees found",
+  "daysRemaining": "{days} days remaining",
+  "@daysRemaining": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "allRequestsReviewed": "All requests have been reviewed",
+  "errorLoadingRequests": "Error loading requests",
+  "checkConsole": "Check console for details",
+  "vacationStatus_draft": "Draft",
+  "vacationStatus_pending": "Pending Approval",
+  "vacationStatus_approved": "Approved",
+  "vacationStatus_rejected": "Rejected",
+  "vacationStatus_cancelled": "Cancelled",
+  "vacationType_annual": "Annual Leave",
+  "vacationType_sick": "Sick Leave",
+  "vacationType_personal": "Personal Leave",
+  "vacationType_unpaid": "Unpaid Leave",
+  "userRole_user": "User",
+  "userRole_manager": "Manager",
+  "userRole_admin": "Admin",
+  "userRole_superAdmin": "Super Admin",
+  "notificationType_requestSubmitted": "Request Submitted",
+  "notificationType_requestApproved": "Request Approved",
+  "notificationType_requestRejected": "Request Rejected",
+  "notificationType_general": "Notification",
+  "you": "You",
+  "remaining": "remaining",
+  "userDeleted": "User deleted successfully",
+  "errorDeletingUser": "Error deleting user",
+  "userAdded": "User added successfully",
+  "userUpdated": "User updated successfully",
+  "deleteUser": "Delete User",
+  "failedToCreateUser": "Failed to create user",
+  "error": "Error",
+  "registerOrganization": "Register New Organization",
+  "vacationManagement": "Vacation Management",
+  "createNewOrganization": "Create New Organization",
+  "organizationName": "Organization Name",
+  "confirmPassword": "Confirm Password",
+  "passwordsDoNotMatch": "Passwords do not match",
+  "registrationFailed": "Registration failed",
+  "organizationSettings": "Organization Settings",
+  "errorLoadingSettings": "Error loading settings",
+  "settingsSavedSuccessfully": "Settings saved successfully",
+  "organizationNotFound": "Organization not found",
+  "defaultAnnualLeaveDays": "Default Annual Leave Days",
+  "defaultVacationDaysHelper": "Default number of vacation days for new employees",
+  "pleaseEnterValue": "Please enter a value",
+  "pleaseEnterValidNumber": "Please enter a valid number",
+  "saveChanges": "Save Changes",
+  "superAdminDashboard": "Super Admin Dashboard",
+  "noOrganizationsFound": "No organizations found",
+  "adminIdLabel": "Admin ID: {id}",
+  "@adminIdLabel": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "resetAdminPassword": "Reset Admin Password",
+  "resetPassword": "Reset Password",
+  "confirmResetAdminPassword": "Are you sure you want to reset the password for the admin of {name}?",
+  "@confirmResetAdminPassword": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "passwordResetSent": "Password reset email sent to {email}",
+  "@passwordResetSent": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "adminUserNotFound": "Admin user not found",
+  "deleteOrganization": "Delete Organization",
+  "confirmDeleteOrganization": "Are you sure you want to delete {name}? This action cannot be undone and will delete all users and data associated with this organization.",
+  "@confirmDeleteOrganization": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "organizationDeleted": "Organization deleted successfully",
+  "sendPasswordReset": "Send password reset email to {email}?",
+  "@sendPasswordReset": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "passwordResetSentSimple": "Password reset email sent",
+  "failedToSendEmail": "Failed to send email",
+  "sendEmail": "Send Email",
+  "notification_newRequest_title": "New Vacation Request",
+  "notification_newRequest_message": "{name} submitted a vacation request",
+  "@notification_newRequest_message": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notification_requestApproved_title": "Request Approved",
+  "notification_requestApproved_message": "Your vacation request has been approved",
+  "notification_requestRejected_title": "Request Rejected",
+  "notification_requestRejected_message": "Your vacation request for {startDate} - {endDate} has been rejected.",
+  "retry": "Retry"
+}

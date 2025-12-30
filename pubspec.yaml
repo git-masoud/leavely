@@ -1,0 +1,63 @@
+name: vacationy
+description: A vacation management mobile app for employees and managers.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  
+  # Firebase
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Persian Calendar & Date
+  shamsi_date: ^1.0.1
+  persian_datetime_picker: ^3.2.0
+  
+  # Localization
+  intl: ^0.20.2
+  
+  # Calendar UI
+  table_calendar: ^3.0.9
+  
+  # UI Components
+  flutter_svg: ^2.0.9
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+  
+  # Utilities
+  uuid: ^4.2.2
+  http: ^1.6.0
+  postgres: ^3.0.7
+  crypto: ^3.0.3
+  flutter_dotenv: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+  generate: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - .env
+
